@@ -2318,6 +2318,60 @@
    "bufferId": "6b08217b1fe41630505d9065",
    "status": "scheduled",
    "source": "Merriam-Webster (thirteen, thirty, fifteen, fifty)"
+  },
+  {
+   "key": "2026-11-30T13:00Z#voice08#ar",
+   "slot": "2026-11-30T13:00Z",
+   "topic": "vo08_agree_levels",
+   "bufferId": "6b0bf0a6c0909a51060447b5",
+   "status": "scheduled",
+   "source": "user voiceover",
+   "dueAtUtc": "2026-11-30T13:00Z"
+  },
+  {
+   "key": "2026-11-30T19:00Z#voice09#ar",
+   "slot": "2026-11-30T19:00Z",
+   "topic": "vo09_test_phrases",
+   "bufferId": "6b0bf0a6ddde5ee10f1287ec",
+   "status": "scheduled",
+   "source": "user voiceover",
+   "dueAtUtc": "2026-11-30T19:00Z"
+  },
+  {
+   "key": "2026-12-01T13:00Z#voice10#ar",
+   "slot": "2026-12-01T13:00Z",
+   "topic": "vo10_ed_endings",
+   "bufferId": "6b0bf0a86bb6589bea61a4cb",
+   "status": "scheduled",
+   "source": "user voiceover",
+   "dueAtUtc": "2026-12-01T13:00Z"
+  },
+  {
+   "key": "2026-12-01T19:00Z#voice12#ar",
+   "slot": "2026-12-01T19:00Z",
+   "topic": "vo12_was_born",
+   "bufferId": "6b0bf0ab6bb6589bea61a604",
+   "status": "scheduled",
+   "source": "user voiceover",
+   "dueAtUtc": "2026-12-01T19:00Z"
+  },
+  {
+   "key": "2026-12-02T13:00Z#voice13#ar",
+   "slot": "2026-12-02T13:00Z",
+   "topic": "vo13_order_food",
+   "bufferId": "6b0bf0aec0909a51060452f3",
+   "status": "scheduled",
+   "source": "user voiceover",
+   "dueAtUtc": "2026-12-02T13:00Z"
+  },
+  {
+   "key": "2026-12-02T19:00Z#voice14#ar",
+   "slot": "2026-12-02T19:00Z",
+   "topic": "vo14_test_words",
+   "bufferId": "6b0bf0b1b0c89c1e6017322c",
+   "status": "scheduled",
+   "source": "user voiceover",
+   "dueAtUtc": "2026-12-02T19:00Z"
   }
  ]
 }
