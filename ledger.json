@@ -2372,6 +2372,78 @@
    "status": "scheduled",
    "source": "user voiceover",
    "dueAtUtc": "2026-12-02T19:00Z"
+  },
+  {
+   "key": "2026-12-03T13:00Z#w2_01_ch_sound#ar",
+   "slot": "2026-12-03T13:00Z",
+   "topic": "w2_01_ch_sound",
+   "bufferId": "6b0ee4fecfd049ab0731d470",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-03T13:00Z"
+  },
+  {
+   "key": "2026-12-03T19:00Z#w2_02_greetings#ar",
+   "slot": "2026-12-03T19:00Z",
+   "topic": "w2_02_greetings",
+   "bufferId": "6b0ee50192546ad156a51ec3",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-03T19:00Z"
+  },
+  {
+   "key": "2026-12-04T13:00Z#w2_03_age_have#ar",
+   "slot": "2026-12-04T13:00Z",
+   "topic": "w2_03_age_have",
+   "bufferId": "6b0ee50454043d0d00051651",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-04T13:00Z"
+  },
+  {
+   "key": "2026-12-04T19:00Z#w2_04_quiz_errors#ar",
+   "slot": "2026-12-04T19:00Z",
+   "topic": "w2_04_quiz_errors",
+   "bufferId": "6b0ee50692546ad156a5249c",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-04T19:00Z"
+  },
+  {
+   "key": "2026-12-05T13:00Z#w2_06_not_sure#ar",
+   "slot": "2026-12-05T13:00Z",
+   "topic": "w2_06_not_sure",
+   "bufferId": "6b0ee509f3c1cbe2b74451f1",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-05T13:00Z"
+  },
+  {
+   "key": "2026-12-05T19:00Z#w2_07_turn_on#ar",
+   "slot": "2026-12-05T19:00Z",
+   "topic": "w2_07_turn_on",
+   "bufferId": "6b0ee50cc4b03d54f502e113",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-05T19:00Z"
+  },
+  {
+   "key": "2026-12-06T13:00Z#w2_08_say_tell#ar",
+   "slot": "2026-12-06T13:00Z",
+   "topic": "w2_08_say_tell",
+   "bufferId": "6b0ee50f54043d0d00051e08",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-06T13:00Z"
+  },
+  {
+   "key": "2026-12-06T19:00Z#w2_09_ship_sheep#ar",
+   "slot": "2026-12-06T19:00Z",
+   "topic": "w2_09_ship_sheep",
+   "bufferId": "6b0ffdaed81ea3f70eb49560",
+   "status": "scheduled",
+   "source": "user voiceover week2",
+   "dueAtUtc": "2026-12-06T19:00Z"
   }
  ]
 }
