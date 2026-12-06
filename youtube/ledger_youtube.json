@@ -273,13 +273,12 @@
    "status": "scheduled"
   },
   {
-   "key": "yt#reels/yt/2026-11-24_story_rainy_morning_yt.mp4",
+   "key": "2026-12-09T10:00Z#story rainy morning",
    "file": "reels/yt/2026-11-24_story_rainy_morning_yt.mp4",
    "topic": "story rainy morning",
-   "bufferId": "6b034587d864a01105edf2f9",
-   "dueAt": "2026-11-26T21:00:00+02:00",
-   "status": "deleted_pending_reschedule",
-   "note": "deleted from Buffer 2026-12-04 (errored); recreate in free YT slot"
+   "bufferId": "6b1585e053f3e69d92c735ff",
+   "dueAt": "2026-12-09T10:00Z",
+   "status": "scheduled"
   },
   {
    "key": "yt#reels/yt/2026-11-24_lesson_so_such_yt.mp4",
@@ -298,31 +297,28 @@
    "status": "scheduled"
   },
   {
-   "key": "yt#reels/yt/2026-11-26_lesson_deduction_yt.mp4",
+   "key": "2026-12-09T16:00Z#lesson deduction",
    "file": "reels/yt/2026-11-26_lesson_deduction_yt.mp4",
    "topic": "lesson deduction",
-   "bufferId": "6b05e77f77f885d567315714",
-   "dueAt": "2026-11-28T15:00:00+02:00",
-   "status": "deleted_pending_reschedule",
-   "note": "deleted from Buffer 2026-12-04 (errored); recreate in free YT slot"
+   "bufferId": "6b1585e453f3e69d92c73916",
+   "dueAt": "2026-12-09T16:00Z",
+   "status": "scheduled"
   },
   {
-   "key": "yt#reels/yt/2026-11-26_dialogue_gym_yt.mp4",
+   "key": "2026-12-10T10:00Z#dialogue gym",
    "file": "reels/yt/2026-11-26_dialogue_gym_yt.mp4",
    "topic": "dialogue gym",
-   "bufferId": "6b05e78277f885d567315815",
-   "dueAt": "2026-11-28T21:00:00+02:00",
-   "status": "deleted_pending_reschedule",
-   "note": "deleted from Buffer 2026-12-04 (errored); recreate in free YT slot"
+   "bufferId": "6b1585e70b3f568c37b5b5ce",
+   "dueAt": "2026-12-10T10:00Z",
+   "status": "scheduled"
   },
   {
-   "key": "yt#reels/yt/2026-11-27_story_surprise_party_yt.mp4",
+   "key": "2026-12-10T16:00Z#story surprise party",
    "file": "reels/yt/2026-11-27_story_surprise_party_yt.mp4",
    "topic": "story surprise party",
-   "bufferId": "6b05e78577f885d5673158b0",
-   "dueAt": "2026-11-29T15:00:00+02:00",
-   "status": "deleted_pending_reschedule",
-   "note": "deleted from Buffer 2026-12-04 (errored); recreate in free YT slot"
+   "bufferId": "6b1585eb53f3e69d92c73c52",
+   "dueAt": "2026-12-10T16:00Z",
+   "status": "scheduled"
   },
   {
    "key": "yt#vo01_v_sound",
