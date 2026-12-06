@@ -76,3 +76,9 @@
 - Tags: `so vs such, الفرق بين so و such, so and such grammar, such a, so many, english grammar, قواعد انجليزي, learn english, speaklo, اتعلم انجليزي`
 ## معنى كلمة REMIND بالإنجليزي مع مثال | كلمة اليوم #Shorts (Nov 27 21:00)
 - Tags: `remind meaning, معنى remind, remind بالعربي, معنى كلمة remind, كلمة اليوم انجليزي, كلمات انجليزية مهمة, learn english, speaklo, اتعلم انجليزي, english vocabulary`
+
+## Batch D (2026-12-09) - YT files ready, NOT yet scheduled on YT (queue full); titles/tags prepared
+- word remember (reels/yt/2026-12-09_word_remember_yt.mp4): title "معنى remember بالإنجليزي: Do you remember me? #Shorts"; tags: remember معنى, remember meaning, يفتكر بالانجليزي, كلمة اليوم, انجليزي للمبتدئين, speaklo. Source MW remember.
+- word prepare (..._word_prepare_yt.mp4): title "معنى prepare بالإنجليزي: يجهّز #Shorts"; tags: prepare معنى, prepare meaning, يجهز بالانجليزي, كلمة اليوم, speaklo. Source MW prepare.
+- dialogue salon (..._dialogue_salon_yt.mp4): title "محادثة في الكوافير بالإنجليزي: I would like a haircut #Shorts"; tags: محادثة انجليزي, في الكوافير بالانجليزي, haircut, انجليزي للمبتدئين, speaklo.
+- dialogue rent car (..._dialogue_rent_car_yt.mp4): title "محادثة تأجير عربية بالإنجليزي: rent a car #Shorts"; tags: تأجير عربية بالانجليزي, rent a car, محادثة انجليزي, انجليزي للسفر, speaklo.

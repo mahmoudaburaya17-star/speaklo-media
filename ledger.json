@@ -2489,6 +2489,42 @@
    "status": "scheduled",
    "source": "user voiceover week2",
    "dueAtUtc": "2026-12-09T11:00Z"
+  },
+  {
+   "key": "2026-12-09T17:00Z#word_remember#ar",
+   "slot": "2026-12-09T17:00Z",
+   "topic": "word_remember",
+   "bufferId": "6b15873b0b3f568c37b6e793",
+   "status": "scheduled",
+   "source": "Merriam-Webster remember",
+   "dueAtUtc": "2026-12-09T17:00Z"
+  },
+  {
+   "key": "2026-12-10T11:00Z#dialogue_salon#ar",
+   "slot": "2026-12-10T11:00Z",
+   "topic": "dialogue_salon",
+   "bufferId": "6b15873e0b3f568c37b6e90e",
+   "status": "scheduled",
+   "source": "own sentences",
+   "dueAtUtc": "2026-12-10T11:00Z"
+  },
+  {
+   "key": "2026-12-10T17:00Z#word_prepare#ar",
+   "slot": "2026-12-10T17:00Z",
+   "topic": "word_prepare",
+   "bufferId": "6b15874153f3e69d92c860b6",
+   "status": "scheduled",
+   "source": "Merriam-Webster prepare",
+   "dueAtUtc": "2026-12-10T17:00Z"
+  },
+  {
+   "key": "2026-12-11T11:00Z#dialogue_rent_car#ar",
+   "slot": "2026-12-11T11:00Z",
+   "topic": "dialogue_rent_car",
+   "bufferId": "6b1587431c3199c0f2ab0263",
+   "status": "scheduled",
+   "source": "own sentences",
+   "dueAtUtc": "2026-12-11T11:00Z"
   }
  ]
 }
