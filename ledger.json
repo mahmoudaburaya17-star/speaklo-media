@@ -2525,6 +2525,51 @@
    "status": "scheduled",
    "source": "own sentences",
    "dueAtUtc": "2026-12-11T11:00Z"
+  },
+  {
+   "key": "2026-12-13T11:00Z#word_forget#ar",
+   "slot": "2026-12-13T11:00Z",
+   "topic": "word_forget",
+   "bufferId": "6b1dc3a3bc9ba00e328db3e8",
+   "status": "scheduled",
+   "source": "MW forget",
+   "dueAtUtc": "2026-12-13T11:00Z"
+  },
+  {
+   "key": "2026-12-13T17:00Z#dialogue_library#ar",
+   "slot": "2026-12-13T17:00Z",
+   "topic": "dialogue_library",
+   "bufferId": "6b1dc3a6466ad54a07915dda",
+   "status": "scheduled",
+   "source": "own sentences",
+   "dueAtUtc": "2026-12-13T17:00Z"
+  },
+  {
+   "key": "2026-12-14T11:00Z#word_visit#ar",
+   "slot": "2026-12-14T11:00Z",
+   "topic": "word_visit",
+   "bufferId": "6b1dc3a96424bceeb23e1386",
+   "status": "scheduled",
+   "source": "MW visit",
+   "dueAtUtc": "2026-12-14T11:00Z"
+  },
+  {
+   "key": "2026-12-14T17:00Z#dialogue_pizza#ar",
+   "slot": "2026-12-14T17:00Z",
+   "topic": "dialogue_pizza",
+   "bufferId": "6b1dc3ac669944ad5ffa717b",
+   "status": "scheduled",
+   "source": "own sentences",
+   "dueAtUtc": "2026-12-14T17:00Z"
+  },
+  {
+   "key": "2026-12-15T11:00Z#word_choose#ar",
+   "slot": "2026-12-15T11:00Z",
+   "topic": "word_choose",
+   "bufferId": "6b1dc3ae466ad54a07915ed0",
+   "status": "scheduled",
+   "source": "MW choose",
+   "dueAtUtc": "2026-12-15T11:00Z"
   }
  ]
 }
